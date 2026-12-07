@@ -1,0 +1,11 @@
+# Ya Cuadró
+
+> Ya Cuadró es un auxiliar contable para México que trabaja por correo. Su asistente se llama Tino.
+
+Tino baja las facturas del SAT con la e.firma del cliente (nunca pide la CIEC), concilia el banco contra las facturas, explica por qué algo no cuadra y entrega pólizas listas para Aspel COI y CONTPAQi, la DIOT y la hoja de ISR e IVA. El contador revisa, firma y presenta.
+
+Para quién: despachos contables, empresas y personas físicas.
+
+Contacto: diagnostico@yacuadro.mx (diagnóstico gratis: "¿estás al corriente con el SAT?").
+
+Conector para asistentes de IA (MCP): muy pronto.
